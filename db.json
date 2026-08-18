@@ -1,10 +1,198 @@
 {
-  "posts": [
+  "empresas":[
+  {
+    "id": 1,
+    "nome": "TechNova Solutions",
+    "setor": "Desenvolvimento de Software",
+    "ano_fundacao": 2015,
+    "faturamento_anual_milhoes_usd": 12.5,
+    "funcionarios": 150,
+    "sede": {
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "pais": "Brasil"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["Python", "React", "AWS", "Docker"],
+    "ativa": true
+  },
+  {
+    "id": 2,
+    "nome": "QuantumCyber",
+    "setor": "Cibersegurança",
+    "ano_fundacao": 2019,
+    "faturamento_anual_milhoes_usd": 8.2,
+    "funcionarios": 65,
+    "sede": {
+      "cidade": "Austin",
+      "estado": "Texas",
+      "pais": "Estados Unidos"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["Go", "Rust", "Kubernetes", "AI/ML"],
+    "ativa": true
+  },
+  {
+    "id": 3,
+    "nome": "EduSphere",
+    "setor": "EdTech",
+    "ano_fundacao": 2021,
+    "faturamento_anual_milhoes_usd": 3.1,
+    "funcionarios": 40,
+    "sede": {
+      "cidade": "Lisboa",
+      "estado": "Estremadura",
+      "pais": "Portugal"
+    },
+    "publico_alvo": "B2C",
+    "tecnologias_principais": ["Node.js", "Flutter", "Firebase"],
+    "ativa": true
+  },
+  {
+    "id": 4,
+    "nome": "Apex Data Analytics",
+    "setor": "Big Data & BI",
+    "ano_fundacao": 2012,
+    "faturamento_anual_milhoes_usd": 45.0,
+    "funcionarios": 520,
+    "sede": {
+      "cidade": "Belo Horizonte",
+      "estado": "MG",
+      "pais": "Brasil"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["Scala", "Python", "Apache Spark", "Hadoop"],
+    "ativa": true
+  },
+  {
+    "id": 5,
+    "nome": "GreenGrid Systems",
+    "setor": "CleanTech",
+    "ano_fundacao": 2017,
+    "faturamento_anual_milhoes_usd": 19.4,
+    "funcionarios": 110,
+    "sede": {
+      "cidade": "Berlim",
+      "estado": "Brandemburgo",
+      "pais": "Alemanha"
+    },
+    "publico_alvo": "B2G",
+    "tecnologias_principais": ["C++", "IoT", "Azure", "TypeScript"],
+    "ativa": false
+  },
     {
-      "id": 1,
-      "title": "hello"
-    }
-  ],
+    "id": 6,
+    "nome": "BioHealth AI",
+    "setor": "HealthTech",
+    "ano_fundacao": 2022,
+    "faturamento_anual_milhoes_usd": 5.7,
+    "funcionarios": 45,
+    "sede": {
+      "cidade": "Florianópolis",
+      "estado": "SC",
+      "pais": "Brasil"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["Python", "PyTorch", "TensorFlow", "FastAPI"],
+    "ativa": true
+  },
+  {
+    "id": 7,
+    "nome": "OmniCart Group",
+    "setor": "E-commerce & Varejo",
+    "ano_fundacao": 2014,
+    "faturamento_anual_milhoes_usd": 89.3,
+    "funcionarios": 1200,
+    "sede": {
+      "cidade": "Buenos Aires",
+      "estado": "CABA",
+      "pais": "Argentina"
+    },
+    "publico_alvo": "B2B2C",
+    "tecnologias_principais": ["Java", "Spring Boot", "Next.js", "PostgreSQL"],
+    "ativa": true
+  },
+  {
+    "id": 8,
+    "nome": "FinFlow Solutions",
+    "setor": "FinTech",
+    "ano_fundacao": 2018,
+    "faturamento_anual_milhoes_usd": 32.1,
+    "funcionarios": 340,
+    "sede": {
+      "cidade": "Londres",
+      "estado": "Inglaterra",
+      "pais": "Reino Unido"
+    },
+    "publico_alvo": "B2C",
+    "tecnologias_principais": ["Elixir", "Phoenix", "AWS", "Kafka"],
+    "ativa": true
+  },
+  {
+    "id": 9,
+    "nome": "LogiRoute Logistics",
+    "setor": "LogTech",
+    "ano_fundacao": 2020,
+    "faturamento_anual_milhoes_usd": 14.8,
+    "funcionarios": 180,
+    "sede": {
+      "cidade": "Curitiba",
+      "estado": "PR",
+      "pais": "Brasil"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["Kotlin", "Swift", "Google Maps API", "Node.js"],
+    "ativa": true
+  },
+  {
+    "id": 10,
+    "nome": "SkyNet Robotics",
+    "setor": "Automação & Robótica",
+    "ano_fundacao": 2011,
+    "faturamento_anual_milhoes_usd": 115.0,
+    "funcionarios": 850,
+    "sede": {
+      "cidade": "Tóquio",
+      "estado": "Kanto",
+      "pais": "Japão"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["C++", "ROS", "Python", "Linux Embedded"],
+    "ativa": true
+  },
+  {
+    "id": 11,
+    "nome": "AgroIntel",
+    "setor": "AgTech",
+    "ano_fundacao": 2016,
+    "faturamento_anual_milhoes_usd": 21.4,
+    "funcionarios": 125,
+    "sede": {
+      "cidade": "Ribeirão Preto",
+      "estado": "SP",
+      "pais": "Brasil"
+    },
+    "publico_alvo": "B2B",
+    "tecnologias_principais": ["Python", "IoT", "Google Cloud", "Django"],
+    "ativa": true
+  },
+  {
+    "id": 12,
+    "nome": "CryptoVault",
+    "setor": "Blockchain & Web3",
+    "ano_fundacao": 2023,
+    "faturamento_anual_milhoes_usd": 2.5,
+    "funcionarios": 22,
+    "sede": {
+      "cidade": "Zug",
+      "estado": "Zug",
+      "pais": "Suíça"
+    },
+    "publico_alvo": "B2C",
+    "tecnologias_principais": ["Solidity", "Rust", "TypeScript", "Ethereum"],
+    "ativa": false
+  }
+],
   "profile": {
     "name": "typicode"
   }
